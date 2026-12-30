@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hello, I'm a Computer Science Student 👋
 
-<!--
-**nikishaa-tech/nikishaa-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Applied AI/ML Engineer
 
-Here are some ideas to get you started:
+I'm a Computer Science student specializing in 
+Artificial Intelligence and Machine Learning, 
+interested in building practical solutions 
+through technology and continuous learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- 🎓 CSE (AI & ML) Student
+- 💻 Learning Python and Java
+- 🤖 Interested in Artificial Intelligence 
+  and Machine Learning
+- 🚀 Exploring innovative real-world projects
+
+## Technical Interests
+- Python
+- Java
+- Machine Learning
+- Deep Learning
+- MLOps
+
+## Current Focus
+Learning, building projects, and improving 
+my problem-solving skills.
+
+## My Goal
+To become an Applied AI/ML Engineer and 
+develop technology that makes a difference.
